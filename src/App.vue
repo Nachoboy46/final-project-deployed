@@ -71,7 +71,7 @@
   />
 
   <footer>
-    <p> All credit goes to open-meteo for providing the wonderful api that supplied all this data, both weather and location. They're great. </p>
+    <p> All credit goes to open-meteo for providing the wonderful api that supplied all this data, both weather and location. They are great. </p>
 </footer>
 </template>
 
