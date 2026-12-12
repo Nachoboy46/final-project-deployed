@@ -9,3 +9,6 @@ One decision I made was to put a loader inside of every location card and have t
 ## Code organization
 My code is organized by what it does, with all the api stuff in one section, all the state stuff in another, all the card stuff in one section, and stuff like that. One thing I don't like about my organization is in the template in App.vue, the cards for locationWeather get are all in the location weather component, but the location cards for the search querey are all in App.vue, not their own special little component like locationWeather. It works, but it's just kind of gross and I don't like it, but it just so built in there it'd be awful to try and move it. I tried having AI do it, but it made so many changes I couldn't even tell what was going on, so I just put it back and dealt with the ugly. Everything is pretty uniform though, I like how it's organized.
 
+## Lighthouse Score
+I got a lighthouse score of 97. This was composed of a 97 in performance, a 98 in acessibility, a 100 in best practices, and a 90 in SEO. This really surprised me, because I thought I would have got a lot lower. I think I got so high because I organized all my files into their respective folders (for the most part), and also because I don't have any images, so that can't drag my score down.
+
